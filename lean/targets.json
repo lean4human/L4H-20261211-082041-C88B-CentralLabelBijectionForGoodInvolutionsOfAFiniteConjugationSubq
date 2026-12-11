@@ -24,6 +24,30 @@
           "value": "它把好对合的计数化为类上常值中心标签的计数,是本笔记所有计数与判据的核心。\n\n证明利用与各共轭映射交换,以及元素之像的共轭映射等于该元素的共轭映射之逆这一条件,说明好对合必把每个元素映为某个中心元素与原元素之逆的乘积,其中该中心元素属于由该集合生成的子群的中心,且只依赖于共轭类。反之每个标签给出一个好对合,两种构造互为逆。"
         }
       },
+      "review": {
+        "boundary_cases": "Includes $X=G$ (then $H=G$) and the case $|Z(H)|=1$ (only label $1$; a good involution exists iff $X=X^{-1}$).",
+        "correspondence": {
+          "conclusion": "Good involutions of $\\operatorname{Conj}X$ are in bijection with central labels, via $\\rho(x)=z(x)x^{-1}$.",
+          "correspondence": "The setting is a nonempty subset X of a finite group that is closed under x y x⁻¹ for x, y ∈ X. That is the source's 'finite conjugation subquandle'; finiteness makes each s_x a bijection of X, so X is invariant under all of H = ⟨X⟩. Good involutions are maps X → X. The commutation and dual conditions are imposed only for x, y ∈ X, which is the correct reading of eq. (good) on Conj X. IsCentralLabel requires the four source conditions: values in Z(H) (centerOfGenerated is exactly the center of the closure), constancy on H-conjugacy classes, z(x)x⁻¹ ∈ X, and z(z(x)x⁻¹) = z(x). The existential bijection with ρ(x) = e(ρ)(x)·x⁻¹ is exactly 'correspond bijectively … the corresponding map is ρ(x) = z(x)x⁻¹'.",
+          "definitions": "$X$ is a nonempty subset of a finite group $G$ closed under conjugation by its own elements ($x,y\\in X\\Rightarrow xyx^{-1}\\in X$), so $\\operatorname{Conj}X=(X,s)$ with $s_x(y)=xyx^{-1}$ is a quandle; $H=\\langle X\\rangle$; $Z(H)$ its center. A good involution of $\\operatorname{Conj}X$ is $\\rho:X\\to X$ with $\\rho^2=\\mathrm{id}$, $\\rho s_x=s_x\\rho$ and $s_{\\rho(x)}=s_x^{-1}$ (as maps of $X$) for all $x\\in X$. A central label is $z:X\\to Z(H)$, constant on $H$-conjugacy classes, with $z(x)x^{-1}\\in X$ and $z(z(x)x^{-1})=z(x)$ for all $x\\in X$.",
+          "hypotheses": "$G$ finite; $X$ nonempty; $X$ closed under $s_x$ for $x\\in X$.",
+          "reviewer": "site-review-VcUpNTxE7jHomAIAuMzcOwqsjWLcNH1M31tvN-5yxcw",
+          "scope": "Original curated target direct-1a72fcd904faf5255d4c77ca / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $G$ be a finite group, $X\\subseteq G$ nonempty with $xyx^{-1}\\in X$ for $x,y\\in X$ (so $\\operatorname{Conj}X$ with $s_x(y)=xyx^{-1}$ is a quandle), and $H=\\langle X\\rangle$. A good involution is $\\rho:X\\to X$ with $\\rho^2=\\mathrm{id}$, $\\rho s_x=s_x\\rho$, $s_{\\rho(x)}=s_x^{-1}$ for all $x\\in X$. A central label is a function $z:X\\to Z(H)$ constant on $H$-conjugacy classes with $z(x)x^{-1}\\in X$ and $z(z(x)x^{-1})=z(x)$ for all $x\\in X$. Then good involutions correspond bijectively to central labels via $\\rho(x)=z(x)x^{-1}$."
+        },
+        "dependencies": "Ta's Theorem 6.7 (arXiv:2505.08090, pp. 13–14), with label $z$ the inverse of Ta's $\\zeta$; the note reproves it for finite conjugation subquandles.",
+        "domains": "$G$ any finite group, $X\\subseteq G$; $\\rho:X\\to X$; $z:X\\to G$ with values in $Z(H)$.",
+        "evidence": {
+          "audit_sha256": "eb645ef0978b77725e24a89354aeab7c2580a6a8ccdcf884f109efeff5d9e311",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8f37ab47fc1aa8c65fe96a6fa49674aa9d94a6cd67f5846cd69fc9c2a3455b23"
+        },
+        "nonvacuity": "Hypotheses hold e.g. for $X=G$ any finite group, or $X=\\{\\pm i,\\pm j\\}\\subset Q_8$ as in Corollary cor:quaternion.",
+        "preparer": "site-publication-832b0b15a4951161fced0d106c76fa31fd8392c9",
+        "reviewer": "site-review-VcUpNTxE7jHomAIAuMzcOwqsjWLcNH1M31tvN-5yxcw",
+        "source_sha256": "1b39c7e0f541ecdf393f48feca97269165094245ff16d58a1021224224454dc6",
+        "target_digest": "554183c1d99a4642bf217e574d2c55b9ccd9e78e6e84583379774c980de2b958"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "832b0b15a4951161fced0d106c76fa31fd8392c9",
         "sha256": "1b39c7e0f541ecdf393f48feca97269165094245ff16d58a1021224224454dc6"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "554183c1d99a4642bf217e574d2c55b9ccd9e78e6e84583379774c980de2b958"
     }
   }
